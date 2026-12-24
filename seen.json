@@ -9836,7 +9836,20 @@
 "what do you mean this isnt by paul mccartney and wings youtubexr2vxdlk7wk": 1798074670,
 "offices to close thursday around camden county due to weather": 1798074670,
 "listens to paul mccartney red rose speedway on well used capitolmpl cassette": 1798074670,
-"what a treasure paul mccartney is": 1798074670
+"what a treasure paul mccartney is": 1798074670,
+"wings christmas party": 1798097238,
+"a couple of santas": 1798097238,
+"paul mccartney no more lonely nights radyoeksen": 1798097238,
+"the tale of a banana": 1798097238,
+"80s windbreaker": 1798097238,
+"ringo starr remembers the beatles 1981": 1798097238,
+"ismuasmonthofmusic musicchallenge 1224 a song that sounds like a gift the beatles now and then probably the last beatles song ever put together using ai i think rip john lennon george harrison openspotifycomtrack4vzijc": 1798097238,
+"from paul mccartney and madonna to beck boards of canada fontaines dc and more mojo selects this years finest albums": 1798097238,
+"john lennon happy xmas war is over christmas song youtubeooaax2of0": 1798097238,
+"paul mccartney wonderful christmastime wwwyoutubecomwatchv94ye": 1798097238,
+"azsongsdecember musicchallenge musicsky 1224 t paul mccartney take it away wwwyoutubecomwatchvkwry": 1798097238,
+"decemberduets musicchallenge day 24 paul mccartney and stevie wonder ebony and ivory musicyoutubecomwatchvfxal": 1798097238,
+"beatles kalender lucka 24 openspotifycomtrack27ryrb": 1798097238
 },
 "seeded": [
 "Google News (PT)",
@@ -9887,7 +9900,7 @@
 "YouTube: Ringo Starr"
 ],
 "pending": [],
-"last_digest": 1798074670.3683333,
+"last_digest": 1798097238.9339783,
 "failing": {
 "Reddit": {
 "since": 1794939109,
@@ -9915,6 +9928,46 @@
 },
 "Google News: Paul McCartney": {
 "since": 1798074670,
+"alerted": false
+},
+"Google News (PT)": {
+"since": 1798097238,
+"alerted": false
+},
+"Google News (ES)": {
+"since": 1798097238,
+"alerted": false
+},
+"Google News: The Beatles": {
+"since": 1798097238,
+"alerted": false
+},
+"Google News: John Lennon": {
+"since": 1798097238,
+"alerted": false
+},
+"Google News: George Harrison": {
+"since": 1798097238,
+"alerted": false
+},
+"Google News: Ringo Starr": {
+"since": 1798097238,
+"alerted": false
+},
+"YouTube: The Beatles": {
+"since": 1798097238,
+"alerted": false
+},
+"YouTube: Paul McCartney": {
+"since": 1798097238,
+"alerted": false
+},
+"YouTube: John Lennon": {
+"since": 1798097238,
+"alerted": false
+},
+"YouTube: Ringo Starr": {
+"since": 1798097238,
 "alerted": false
 }
 }
